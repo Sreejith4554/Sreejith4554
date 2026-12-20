@@ -2,9 +2,9 @@
 
 **Project Management · PMO & Portfolio Governance · Digital Transformation · Business Operations**
 
-I'm a Berlin-based project management and operations professional with an MBA in Project Management and a B.Eng. in Automobile Engineering. My experience spans cross-functional project delivery, PMO governance, enterprise systems implementation, AI-enabled digital initiatives and operational improvement.
+I'm a project manager and PMO professional based in Berlin. My background combines an MBA in Project Management with engineering, enterprise systems, AI-enabled delivery and business operations. I work across the delivery lifecycle, from requirements and planning through integration, testing, release readiness and operational handover.
 
-I bridge business and technology by turning requirements into delivery plans, making risks and dependencies visible, simplifying workflows through automation and building decision-ready reporting.
+I care about making complex work manageable: clear ownership, realistic plans, timely decisions and reliable evidence. The systems below reflect how I apply that approach to portfolio governance, risk analytics, integration and workflow automation.
 
 [Connect on LinkedIn](https://www.linkedin.com/in/sreejithsivakumar) · [Explore my repositories](https://github.com/Sreejith4554?tab=repositories)
 
@@ -26,6 +26,16 @@ The included demonstration uses 18 synthetic projects across 7 departments and 1
 [Repository](https://github.com/Sreejith4554/pmo-portfolio-command-center) · [v1.1.0-rc.1 release](https://github.com/Sreejith4554/pmo-portfolio-command-center/releases/tag/v1.1.0-rc.1) · [Workspace guide](https://github.com/Sreejith4554/pmo-portfolio-command-center/blob/main/docs/workspaces.md) · [Contribute](https://github.com/Sreejith4554/pmo-portfolio-command-center/blob/main/CONTRIBUTING.md) · [Share feedback](https://github.com/Sreejith4554/pmo-portfolio-command-center/issues/3)
 
 I welcome reproducible bug reports, documentation improvements and practical feedback from PMO practitioners and contributors.
+
+### Fraud Detection & Analytics Delivery Platform
+
+**Creator and maintainer** · FastAPI, PostgreSQL, Streamlit, Python and Docker
+
+I delivered an integrated fraud detection and review workflow that connects model inference with transactional persistence, alert routing, investigation notes and controlled review decisions. The work includes data and model validation, service integration, failure handling and release governance.
+
+The verified v1.2.0 release passed 95 local PostgreSQL-backed tests and three hosted integration, container and CodeQL checks. The model was evaluated on a held-out dataset; the platform is intended for local evaluation, not real financial decisions.
+
+[Repository](https://github.com/Sreejith4554/fraud-detection-analytics-platform) · [v1.2.0 release](https://github.com/Sreejith4554/fraud-detection-analytics-platform/releases/tag/v1.2.0) · [Delivery documentation](https://github.com/Sreejith4554/fraud-detection-analytics-platform/blob/main/docs/portfolio-case-study.md)
 
 ## Featured projects
 
@@ -56,8 +66,8 @@ I welcome reproducible bug reports, documentation improvements and practical fee
 
 ## Education and selected professional development
 
-- MBA, Project Management — University for the Creative Arts
-- B.Eng., Automobile Engineering — Anna University
+- MBA, Project Management: University for the Creative Arts
+- B.Eng., Automobile Engineering: Anna University
 - Google Project Management Professional Certificate
 - Atlassian Agile Project Management
 - SAP Professional Fundamentals
@@ -72,4 +82,4 @@ I'm open to full-time opportunities and professional collaboration in project ma
 
 [LinkedIn](https://www.linkedin.com/in/sreejithsivakumar) · [GitHub repositories](https://github.com/Sreejith4554?tab=repositories)
 
-*Portfolio disclosure: My featured repositories are independent projects and synthetic case studies, not representations of confidential employer/client implementations. Features, assumptions, validation and limitations are documented in the relevant repositories.*
+*The repositories document their data sources, implementation status, verification and limitations. Sample scenarios and synthetic datasets are identified where used.*
