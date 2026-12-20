@@ -1,114 +1,75 @@
 # Hi, I'm Sreejith Sivakumar 👋
 
-**Project Delivery · PMO · Business Operations · Project Coordination**
+**Project Management · PMO & Portfolio Governance · Digital Transformation · Business Operations**
 
-Berlin-based project and operations professional with an MBA in Project Management and an engineering background. I focus on bringing structure and visibility to cross-functional delivery through project controls, governance, process improvement, automation and decision-ready reporting.
+I'm a Berlin-based project management and operations professional with an MBA in Project Management and a B.Eng. in Automobile Engineering. My experience spans cross-functional project delivery, PMO governance, enterprise systems implementation, AI-enabled digital initiatives and operational improvement.
 
-## Featured Projects
+I bridge business and technology by turning requirements into delivery plans, making risks and dependencies visible, simplifying workflows through automation and building decision-ready reporting.
 
-### 📊 PMO Portfolio Command Center
-**Portfolio Governance · RAID · Financials · Dependencies · Power BI**
+[Connect on LinkedIn](https://www.linkedin.com/in/sreejithsivakumar) · [Explore my repositories](https://github.com/Sreejith4554?tab=repositories)
 
-A portfolio-level PMO system for managing project health, milestones, RAID, budgets, resources and cross-project dependencies across an 18-project synthetic portfolio.
+## Open-source work
 
-**Highlights:** Executive portfolio reporting · Project health governance · Schedule & milestone control · RAID management · Financial monitoring · Dependency analysis · Resource visibility · Power BI
+### PMO Portfolio Command Center
 
-[View repository →](../pmo-portfolio-command-center)
+**Creator and primary maintainer** · MIT-licensed · Python, SQLite, JavaScript and Power BI
 
----
+A free, local-first PMO workspace designed to help project managers, PMO teams and independent practitioners consolidate portfolio evidence and prepare governance reviews.
 
-### 🔄 Enterprise EDI Integration Delivery
-**Integration Delivery · Project Controls · Testing · Release Readiness**
+- Portfolio and project health, milestones, RAID, financials, dependencies and resource visibility.
+- Validated CSV and optional Excel imports into isolated local workspaces.
+- Persistent, reversible scenario edits and transparent health rules.
+- Weekly management reports and analytical exports for Power BI.
 
-An end-to-end B2B integration delivery case study covering requirements, backlog management, acceptance criteria, RAID, integration planning, testing, failure recovery, release readiness and operational handover.
+The included demonstration uses 18 synthetic projects across 7 departments and 12 reporting periods. Users can also import their own data locally. The current release is a single-user pre-release for evaluation, not an enterprise-hosted multi-user platform.
 
-**Highlights:** Requirements & scope · Acceptance criteria · RAID · Delivery backlog · Integration coordination · Testing strategy · Release controls · Operational readiness
+[Repository](https://github.com/Sreejith4554/pmo-portfolio-command-center) · [v1.1.0-rc.1 release](https://github.com/Sreejith4554/pmo-portfolio-command-center/releases/tag/v1.1.0-rc.1) · [Workspace guide](https://github.com/Sreejith4554/pmo-portfolio-command-center/blob/main/docs/workspaces.md) · [Contribute](https://github.com/Sreejith4554/pmo-portfolio-command-center/blob/main/CONTRIBUTING.md) · [Share feedback](https://github.com/Sreejith4554/pmo-portfolio-command-center/issues/3)
 
-[View repository →](../enterprise-edi-integration-delivery)
+I welcome reproducible bug reports, documentation improvements and practical feedback from PMO practitioners and contributors.
 
----
+## Featured projects
 
-### ⚙️ Project Delivery Automation Hub
-**n8n · PMO Automation · Escalation · Stakeholder Reporting**
+| Project | Focus |
+| --- | --- |
+| [Enterprise EDI Integration Delivery](https://github.com/Sreejith4554/enterprise-edi-integration-delivery) | B2B integration requirements, backlog, acceptance criteria, testing, recovery, release readiness and handover |
+| [Project Delivery Automation Hub](https://github.com/Sreejith4554/n8n-project-delivery-automation) | n8n-based portfolio health monitoring, risk escalation, stakeholder reporting and analytics-ready history |
+| [Jira & Agile Operations Architecture](https://github.com/Sreejith4554/jira-agile-operations-architecture) | Jira workflows, issue taxonomy, JQL, dependency tracking, blocker escalation and Agile governance |
+| [BPMN Process Redesign](https://github.com/Sreejith4554/bpmn-process-redesign-guide) | As-Is/To-Be mapping, root-cause analysis, process controls and implementation planning |
+| [Enterprise Workflow Automation Hub](https://github.com/Sreejith4554/enterprise-workflow-automation-hub) | Reusable RAID/OPL intake, Jira integration, escalation and operational controls |
+| [Operational KPI & Delivery Analytics](https://github.com/Sreejith4554/operational-kpi-delivery-analytics) | Delivery KPIs, RAID data, DAX and executive reporting concepts |
 
-A project-delivery automation system coordinating portfolio health monitoring, risk escalation, stakeholder reporting, notification routing, weekly PMO summaries and analytics-ready history.
+## What I work on
 
-**Highlights:** Project health monitoring · Risk escalation · Workflow automation · Stakeholder reporting · Governance rules · Auditability · Power BI-ready analytics
+- **Project and programme delivery:** requirements, scope, integrated plans, milestones, budgets, stakeholder coordination, UAT, release readiness and handover.
+- **PMO and portfolio governance:** RAID, RACI, decision logs, dependency mapping, change control, governance reviews and management reporting.
+- **Digital transformation and enterprise systems:** AI and automation initiatives, ERP/SaaS implementation coordination, REST API integrations and data migration.
+- **Business operations and continuous improvement:** process mapping, BPMN, SOPs, workflow standardisation and KPI-driven improvement.
 
-[View repository →](../n8n-project-delivery-automation)
+## Tools and methods
 
----
+| Area | Tools and methods |
+| --- | --- |
+| Delivery & governance | Jira, Confluence, Smartsheet, MS Project, Agile, RAID, RACI, UAT |
+| Analytics & reporting | Power BI, DAX, Excel, KPI design, executive reporting |
+| Process & automation | BPMN, n8n, Power Automate, SharePoint, workflow automation |
+| Technical foundation | Python, SQL, REST APIs, Git/GitHub, Docker |
 
-### 🧩 Jira & Agile Operations Architecture
-**Jira · JQL · Agile Governance · Delivery Controls**
+## Education and selected professional development
 
-A reusable Jira governance architecture for structuring cross-functional delivery through standardized workflows, issue taxonomy, dependency management, blocker escalation and automation.
-
-**Highlights:** JQL · Workflow design · Dependency tracking · Blocker escalation · Automation rules · Definition of Done · Sprint governance
-
-[View repository →](../jira-agile-operations-architecture)
-
----
-
-### 🔀 BPMN Process Redesign
-**Process Improvement · BPMN 2.0 · Root-Cause Analysis**
-
-An end-to-end process-improvement case study covering As-Is analysis, root-cause diagnosis, To-Be process design, control planning and implementation.
-
-**Highlights:** BPMN 2.0 · As-Is / To-Be · Root-cause analysis · Process controls · Handoff improvement · Implementation planning
-
-[View repository →](../bpmn-process-redesign-guide)
-
----
-
-## Additional Work
-
-**Enterprise Workflow Automation Hub**  
-Reusable automation architecture for RAID/OPL intake, Jira integration, escalation and operational controls.  
-[View repository →](../enterprise-workflow-automation-hub)
-
-**Operational KPI & Delivery Analytics**  
-Project and operations analytics using delivery KPIs, RAID data, DAX and executive reporting concepts.  
-[View repository →](../operational-kpi-delivery-analytics)
-
-## How I Approach Delivery
-
-I focus on four practical questions:
-
-1. **Is delivery visible?** — Clear milestones, owners, dependencies, risks and decisions.
-2. **Are exceptions controlled?** — RAID discipline, escalation thresholds and accountable actions.
-3. **Can coordination be simplified?** — Standardize processes and automate repetitive work where appropriate.
-4. **Can management act on the information?** — Turn delivery data into concise, decision-ready reporting.
-
-## Tools & Methods
-
-**Project & Delivery**  
-Jira · Confluence · RAID · Agile · PMO Governance · UAT · Project Controls · Stakeholder Reporting
-
-**Analytics & Reporting**  
-Power BI · DAX · Advanced Excel · KPI Design · Executive Reporting
-
-**Process & Automation**  
-BPMN · Process Mapping · n8n · Power Automate · Workflow Automation · SharePoint
-
-**Technical Foundation**  
-Python · SQL · Git/GitHub · APIs · Docker
-
-## Certifications
-
+- MBA, Project Management — University for the Creative Arts
+- B.Eng., Automobile Engineering — Anna University
 - Google Project Management Professional Certificate
+- Atlassian Agile Project Management
 - SAP Professional Fundamentals
+- ServiceNow IT Leadership
+- CSCMP Project Management for Supply Chain
 
-## Portfolio Note
+## Let's connect
 
-The repositories featured here are independent projects and synthetic case studies created to demonstrate practical approaches to project delivery, PMO governance, business operations, process improvement and automation.
+I'm open to full-time opportunities and professional collaboration in project management, PMO, digital transformation, implementation and business operations.
 
-They do not contain confidential employer or client information. Individual repositories document their assumptions, implementation status and limitations.
+**Berlin, Germany** · English (fluent) · German (A2)
 
-## Currently Exploring Opportunities
+[LinkedIn](https://www.linkedin.com/in/sreejithsivakumar) · [GitHub repositories](https://github.com/Sreejith4554?tab=repositories)
 
-Interested in full-time opportunities across **Project Coordination, Project Delivery, PMO, Business Operations, Transformation and Implementation**.
-
-📍 Berlin, Germany  
-🌐 English — Full professional proficiency  
-🇩🇪 German — A2, actively improving
+*Portfolio disclosure: My featured repositories are independent projects and synthetic case studies, not representations of confidential employer/client implementations. Features, assumptions, validation and limitations are documented in the relevant repositories.*
