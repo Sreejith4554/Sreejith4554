@@ -1,85 +1,127 @@
-# Hi, I'm Sreejith Sivakumar 👋
+# Sreejith Sivakumar
 
-**Project Management · PMO & Portfolio Governance · Digital Transformation · Business Operations**
+![Sreejith Sivakumar | Project Management, AI and Digital Delivery, PMO and Business Transformation](assets/hero.svg)
 
-I'm a project manager and PMO professional based in Berlin. My background combines an MBA in Project Management with engineering, enterprise systems, AI-enabled delivery and business operations. I work across the delivery lifecycle, from requirements and planning through integration, testing, release readiness and operational handover.
+**Project Management | AI & Digital Delivery | PMO | Business Transformation**
 
-I care about making complex work manageable: clear ownership, realistic plans, timely decisions and reliable evidence. The systems below reflect how I apply that approach to portfolio governance, risk analytics, integration and workflow automation.
+Berlin, Germany · [LinkedIn](https://www.linkedin.com/in/sreejithsivakumar) · [GitHub repositories](https://github.com/Sreejith4554?tab=repositories)
 
-[Connect on LinkedIn](https://www.linkedin.com/in/sreejithsivakumar) · [Explore my repositories](https://github.com/Sreejith4554?tab=repositories)
+I connect business objectives with the work required to deliver technology: clear requirements, realistic plans, integration and quality gates, accountable governance and operational handover. My background spans AI-enabled delivery, enterprise systems, portfolio governance and operational improvement.
 
-## Open-source work
+The solutions below demonstrate that approach through runnable reference implementations, transparent synthetic scenarios, and documented delivery evidence. They are separate from confidential professional engagements.
 
-### PMO Portfolio Command Center
+## Featured solutions
 
-**Creator and primary maintainer** · MIT-licensed · Python, SQLite, JavaScript and Power BI
+### [PMO Portfolio Command Center](https://github.com/Sreejith4554/pmo-portfolio-command-center)
 
-A free, local-first PMO workspace designed to help project managers, PMO teams and independent practitioners consolidate portfolio evidence and prepare governance reviews.
+<img src="assets/pmo-portfolio-command-center.svg" alt="Portfolio governance workflow" width="440">
 
-- Portfolio and project health, milestones, RAID, financials, dependencies and resource visibility.
-- Validated CSV and optional Excel imports into isolated local workspaces.
-- Persistent, reversible scenario edits and transparent health rules.
-- Weekly management reports and analytical exports for Power BI.
+A local workspace connecting project health, RAID, financials, dependencies and resource visibility to management decisions.
 
-The included demonstration uses 18 synthetic projects across 7 departments and 12 reporting periods. Users can also import their own data locally. The current release is a single-user pre-release for evaluation, not an enterprise-hosted multi-user platform.
+**Delivery evidence:** Runnable pre-release. The bundled fixture contains 18 simulated projects, seven departments and 12 reporting periods. v1.1.0-rc.1 is an evaluation pre-release.
 
-[Repository](https://github.com/Sreejith4554/pmo-portfolio-command-center) · [v1.1.0-rc.1 release](https://github.com/Sreejith4554/pmo-portfolio-command-center/releases/tag/v1.1.0-rc.1) · [Workspace guide](https://github.com/Sreejith4554/pmo-portfolio-command-center/blob/main/docs/workspaces.md) · [Contribute](https://github.com/Sreejith4554/pmo-portfolio-command-center/blob/main/CONTRIBUTING.md) · [Share feedback](https://github.com/Sreejith4554/pmo-portfolio-command-center/issues/3)
+Python · SQLite · JavaScript · Power BI
 
-I welcome reproducible bug reports, documentation improvements and practical feedback from PMO practitioners and contributors.
+[Repository](https://github.com/Sreejith4554/pmo-portfolio-command-center) · [Technical evidence](https://github.com/Sreejith4554/pmo-portfolio-command-center/actions/runs/50617926373) · [Guide](https://github.com/Sreejith4554/pmo-portfolio-command-center/blob/main/docs/workspaces.md)
 
-### Fraud Detection & Analytics Delivery Platform
+### [Fraud Detection & Risk Analytics](https://github.com/Sreejith4554/fraud-detection-analytics-platform)
 
-**Creator and maintainer** · FastAPI, PostgreSQL, Streamlit, Python and Docker
+<img src="assets/fraud-detection-analytics-platform.svg" alt="AI delivery &amp; risk workflow" width="440">
 
-I delivered an integrated fraud detection and review workflow that connects model inference with transactional persistence, alert routing, investigation notes and controlled review decisions. The work includes data and model validation, service integration, failure handling and release governance.
+Machine-learning inference, transaction persistence, routed alerts and a controlled human investigation lifecycle.
 
-The verified v1.2.0 release passed 95 local PostgreSQL-backed tests and three hosted integration, container and CodeQL checks. The model was evaluated on a held-out dataset; the platform is intended for local evaluation, not real financial decisions.
+**Delivery evidence:** v1.2.0 released · CI repair pending. Released v1.2.0 supports persisted investigation and linked alert resolution. It is not a verified production fraud system.
 
-[Repository](https://github.com/Sreejith4554/fraud-detection-analytics-platform) · [v1.2.0 release](https://github.com/Sreejith4554/fraud-detection-analytics-platform/releases/tag/v1.2.0) · [Delivery documentation](https://github.com/Sreejith4554/fraud-detection-analytics-platform/blob/main/docs/portfolio-case-study.md)
+FastAPI · PostgreSQL · Streamlit · Python · Docker
 
-## Featured projects
+[Repository](https://github.com/Sreejith4554/fraud-detection-analytics-platform) · [Technical evidence](https://github.com/Sreejith4554/fraud-detection-analytics-platform/actions/runs/50619217027) · [Guide](https://github.com/Sreejith4554/fraud-detection-analytics-platform/blob/main/docs/portfolio-case-study.md)
 
-| Project | Focus |
+### [Project Delivery Automation Hub](https://github.com/Sreejith4554/n8n-project-delivery-automation)
+
+<img src="assets/n8n-project-delivery-automation.svg" alt="Intelligent workflow automation workflow" width="440">
+
+Six workflows for project health, escalation, reporting, safe notification and analytics exports.
+
+**Delivery evidence:** Runnable reference solution. Two synthetic reporting dates produce a traceable 10-project health snapshot and portfolio digest.
+
+n8n · Python · SQLite · Docker · optional Ollama
+
+[Repository](https://github.com/Sreejith4554/n8n-project-delivery-automation) · [Technical evidence](https://github.com/Sreejith4554/n8n-project-delivery-automation/actions/runs/50617929586) · [Guide](https://github.com/Sreejith4554/n8n-project-delivery-automation/blob/main/docs/architecture.md)
+
+### [Enterprise EDI Integration Delivery](https://github.com/Sreejith4554/enterprise-edi-integration-delivery)
+
+<img src="assets/enterprise-edi-integration-delivery.svg" alt="Enterprise systems &amp; integration workflow" width="440">
+
+B2B order intake, canonical mapping, durable processing, ERP simulation and traceable failure recovery.
+
+**Delivery evidence:** Runnable reference solution. Two inbound formats reach the simulated ERP, including a controlled outage-and-retry scenario. No production ERP integration is claimed.
+
+FastAPI · RabbitMQ · PostgreSQL · Docker · pytest
+
+[Repository](https://github.com/Sreejith4554/enterprise-edi-integration-delivery) · [Technical evidence](https://github.com/Sreejith4554/enterprise-edi-integration-delivery/actions/runs/50617932282) · [Guide](https://github.com/Sreejith4554/enterprise-edi-integration-delivery/blob/main/delivery/acceptance-criteria.md)
+
+### [Operational KPI & Delivery Analytics](https://github.com/Sreejith4554/operational-kpi-delivery-analytics)
+
+<img src="assets/operational-kpi-delivery-analytics.svg" alt="Business operations intelligence workflow" width="440">
+
+A synthetic management reporting model for forecast variance, cost, RAID and resource capacity.
+
+**Delivery evidence:** Dashboard prototype. The fixture supports an evidence-based KPI discussion. No actual cost savings or management adoption is claimed.
+
+Streamlit · pandas · Plotly · Power BI DAX
+
+[Repository](https://github.com/Sreejith4554/operational-kpi-delivery-analytics) · [Technical evidence](https://github.com/Sreejith4554/operational-kpi-delivery-analytics/tree/main/data) · [Guide](https://github.com/Sreejith4554/operational-kpi-delivery-analytics/blob/main/docs/data-dictionary.md)
+
+### [BPMN Process Redesign](https://github.com/Sreejith4554/bpmn-process-redesign-guide)
+
+<img src="assets/bpmn-process-redesign-guide.svg" alt="Business process transformation workflow" width="440">
+
+Current-state analysis, target onboarding process, control design and phased implementation planning.
+
+**Delivery evidence:** Documented process case study. The design provides a structured pilot hypothesis, not a measured improvement.
+
+BPMN 2.0 XML · Mermaid · control planning
+
+[Repository](https://github.com/Sreejith4554/bpmn-process-redesign-guide) · [Technical evidence](https://github.com/Sreejith4554/bpmn-process-redesign-guide/tree/main/bpmn) · [Guide](https://github.com/Sreejith4554/bpmn-process-redesign-guide/blob/main/docs/control-plan.md)
+
+## Professional expertise
+
+| Delivery discipline | Focus |
 | --- | --- |
-| [Enterprise EDI Integration Delivery](https://github.com/Sreejith4554/enterprise-edi-integration-delivery) | B2B integration requirements, backlog, acceptance criteria, testing, recovery, release readiness and handover |
-| [Project Delivery Automation Hub](https://github.com/Sreejith4554/n8n-project-delivery-automation) | n8n-based portfolio health monitoring, risk escalation, stakeholder reporting and analytics-ready history |
-| [Jira & Agile Operations Architecture](https://github.com/Sreejith4554/jira-agile-operations-architecture) | Jira workflows, issue taxonomy, JQL, dependency tracking, blocker escalation and Agile governance |
-| [BPMN Process Redesign](https://github.com/Sreejith4554/bpmn-process-redesign-guide) | As-Is/To-Be mapping, root-cause analysis, process controls and implementation planning |
-| [Enterprise Workflow Automation Hub](https://github.com/Sreejith4554/enterprise-workflow-automation-hub) | Reusable RAID/OPL intake, Jira integration, escalation and operational controls |
-| [Operational KPI & Delivery Analytics](https://github.com/Sreejith4554/operational-kpi-delivery-analytics) | Delivery KPIs, RAID data, DAX and executive reporting concepts |
+| Project and programme delivery | Scope, requirements, integrated planning, dependency management, UAT, release readiness |
+| PMO and portfolio governance | RAID, RACI, change control, financial visibility, executive reporting |
+| AI and intelligent automation | AI product implementation, workflow design, integration contracts, human oversight |
+| Enterprise systems and integration | ERP delivery, REST APIs, EDI, data migration, acceptance testing |
+| Business transformation | Process mapping, BPMN, SOPs, operational improvement, benefits measurement |
+| Risk, security and compliance | Risk controls, documented decisions, security governance and compliance fundamentals |
+| Data and business intelligence | Power BI, Excel, DAX, operational KPIs, evidence-based decision support |
 
-## What I work on
+## Supporting delivery assets
 
-- **Project and programme delivery:** requirements, scope, integrated plans, milestones, budgets, stakeholder coordination, UAT, release readiness and handover.
-- **PMO and portfolio governance:** RAID, RACI, decision logs, dependency mapping, change control, governance reviews and management reporting.
-- **Digital transformation and enterprise systems:** AI and automation initiatives, ERP/SaaS implementation coordination, REST API integrations and data migration.
-- **Business operations and continuous improvement:** process mapping, BPMN, SOPs, workflow standardisation and KPI-driven improvement.
+- [Jira & Agile Operations Architecture](https://github.com/Sreejith4554/jira-agile-operations-architecture): workflow controls, backlog, JQL and escalation patterns.
+- [Enterprise Workflow Automation Hub](https://github.com/Sreejith4554/enterprise-workflow-automation-hub): incident intake, routing, synchronisation and auditability design.
 
-## Tools and methods
+## Technology ecosystem
 
-| Area | Tools and methods |
-| --- | --- |
-| Delivery & governance | Jira, Confluence, Smartsheet, MS Project, Agile, RAID, RACI, UAT |
-| Analytics & reporting | Power BI, DAX, Excel, KPI design, executive reporting |
-| Process & automation | BPMN, n8n, Power Automate, SharePoint, workflow automation |
-| Technical foundation | Python, SQL, REST APIs, Git/GitHub, Docker |
+**Delivery:** Jira, Confluence, Smartsheet, MS Project, Agile and hybrid delivery.
+**Analytics:** Power BI, Excel, DAX, SQL and KPI modelling.
+**Implementation:** Python, REST APIs, Docker, GitHub Actions, n8n and enterprise integration patterns.
+**Enterprise systems:** SAP ERP delivery and implementation coordination.
 
-## Education and selected professional development
+## Education and selected credentials
 
-- MBA, Project Management: University for the Creative Arts
-- B.Eng., Automobile Engineering: Anna University
+- MBA, Project Management | University for the Creative Arts, 2025
+- B.Eng., Automobile Engineering | Anna University, 2022
 - Google Project Management Professional Certificate
 - Atlassian Agile Project Management
 - SAP Professional Fundamentals
 - ServiceNow IT Leadership
 - CSCMP Project Management for Supply Chain
 
-## Let's connect
+## Contact
 
-I'm open to full-time opportunities and professional collaboration in project management, PMO, digital transformation, implementation and business operations.
+I welcome conversations about project and programme delivery, PMO, digital transformation, enterprise implementation, product operations and information security project management.
 
-**Berlin, Germany** · English (fluent) · German (A2)
+[Connect on LinkedIn](https://www.linkedin.com/in/sreejithsivakumar) · [Review the repositories](https://github.com/Sreejith4554?tab=repositories)
 
-[LinkedIn](https://www.linkedin.com/in/sreejithsivakumar) · [GitHub repositories](https://github.com/Sreejith4554?tab=repositories)
-
-*The repositories document their data sources, implementation status, verification and limitations. Sample scenarios and synthetic datasets are identified where used.*
+*Portfolio evidence describes the specific environment and scope tested. Synthetic demonstration results and historic releases are not claims of commercial deployment.*
