@@ -22,7 +22,7 @@ A local workspace connecting project health, RAID, financials, dependencies and 
 
 Python · SQLite · JavaScript · Power BI
 
-[Repository](https://github.com/Sreejith4554/pmo-portfolio-command-center) · [Technical evidence](https://github.com/Sreejith4554/pmo-portfolio-command-center/actions/runs/50617926373) · [Guide](https://github.com/Sreejith4554/pmo-portfolio-command-center/blob/main/docs/workspaces.md)
+[Repository](https://github.com/Sreejith4554/pmo-portfolio-command-center) · [Technical evidence](https://github.com/Sreejith4554/pmo-portfolio-command-center/actions/runs/52413191662) · [Guide](https://github.com/Sreejith4554/pmo-portfolio-command-center/blob/main/docs/workspaces.md)
 
 ### [Fraud Detection & Risk Analytics](https://github.com/Sreejith4554/fraud-detection-analytics-platform)
 
@@ -30,11 +30,11 @@ Python · SQLite · JavaScript · Power BI
 
 Machine-learning inference, transaction persistence, routed alerts and a controlled human investigation lifecycle.
 
-**Delivery evidence:** v1.2.0 released · CI repair pending. Released v1.2.0 supports persisted investigation and linked alert resolution. It is not a verified production fraud system.
+**Delivery evidence:** v1.2.0 released · dependency gate blocked. Released v1.2.0 supports persisted investigation and linked alert resolution. It is not a verified production fraud system. Review-branch CodeQL passed; the full build is blocked by a documented dependency advisory, not waived. [Remediation issue](https://github.com/Sreejith4554/fraud-detection-analytics-platform/issues/26).
 
 FastAPI · PostgreSQL · Streamlit · Python · Docker
 
-[Repository](https://github.com/Sreejith4554/fraud-detection-analytics-platform) · [Technical evidence](https://github.com/Sreejith4554/fraud-detection-analytics-platform/actions/runs/50619217027) · [Guide](https://github.com/Sreejith4554/fraud-detection-analytics-platform/blob/main/docs/portfolio-case-study.md)
+[Repository](https://github.com/Sreejith4554/fraud-detection-analytics-platform) · [Technical evidence](https://github.com/Sreejith4554/fraud-detection-analytics-platform/actions/runs/52412736137) · [Guide](https://github.com/Sreejith4554/fraud-detection-analytics-platform/blob/main/docs/portfolio-case-study.md)
 
 ### [Project Delivery Automation Hub](https://github.com/Sreejith4554/n8n-project-delivery-automation)
 
@@ -46,7 +46,7 @@ Six workflows for project health, escalation, reporting, safe notification and a
 
 n8n · Python · SQLite · Docker · optional Ollama
 
-[Repository](https://github.com/Sreejith4554/n8n-project-delivery-automation) · [Technical evidence](https://github.com/Sreejith4554/n8n-project-delivery-automation/actions/runs/50617929586) · [Guide](https://github.com/Sreejith4554/n8n-project-delivery-automation/blob/main/docs/architecture.md)
+[Repository](https://github.com/Sreejith4554/n8n-project-delivery-automation) · [Technical evidence](https://github.com/Sreejith4554/n8n-project-delivery-automation/actions/runs/52412843239) · [Guide](https://github.com/Sreejith4554/n8n-project-delivery-automation/blob/main/docs/architecture.md)
 
 ### [Enterprise EDI Integration Delivery](https://github.com/Sreejith4554/enterprise-edi-integration-delivery)
 
@@ -58,7 +58,7 @@ B2B order intake, canonical mapping, durable processing, ERP simulation and trac
 
 FastAPI · RabbitMQ · PostgreSQL · Docker · pytest
 
-[Repository](https://github.com/Sreejith4554/enterprise-edi-integration-delivery) · [Technical evidence](https://github.com/Sreejith4554/enterprise-edi-integration-delivery/actions/runs/50617932282) · [Guide](https://github.com/Sreejith4554/enterprise-edi-integration-delivery/blob/main/delivery/acceptance-criteria.md)
+[Repository](https://github.com/Sreejith4554/enterprise-edi-integration-delivery) · [Technical evidence](https://github.com/Sreejith4554/enterprise-edi-integration-delivery/actions/runs/52412830663) · [Guide](https://github.com/Sreejith4554/enterprise-edi-integration-delivery/blob/main/delivery/acceptance-criteria.md)
 
 ### [Operational KPI & Delivery Analytics](https://github.com/Sreejith4554/operational-kpi-delivery-analytics)
 
@@ -70,7 +70,7 @@ A synthetic management reporting model for forecast variance, cost, RAID and res
 
 Streamlit · pandas · Plotly · Power BI DAX
 
-[Repository](https://github.com/Sreejith4554/operational-kpi-delivery-analytics) · [Technical evidence](https://github.com/Sreejith4554/operational-kpi-delivery-analytics/tree/main/data) · [Guide](https://github.com/Sreejith4554/operational-kpi-delivery-analytics/blob/main/docs/data-dictionary.md)
+[Repository](https://github.com/Sreejith4554/operational-kpi-delivery-analytics) · [Technical evidence](https://github.com/Sreejith4554/operational-kpi-delivery-analytics/actions/runs/52416334145) · [Guide](https://github.com/Sreejith4554/operational-kpi-delivery-analytics/blob/main/docs/data-dictionary.md)
 
 ### [BPMN Process Redesign](https://github.com/Sreejith4554/bpmn-process-redesign-guide)
 
@@ -82,7 +82,17 @@ Current-state analysis, target onboarding process, control design and phased imp
 
 BPMN 2.0 XML · Mermaid · control planning
 
-[Repository](https://github.com/Sreejith4554/bpmn-process-redesign-guide) · [Technical evidence](https://github.com/Sreejith4554/bpmn-process-redesign-guide/tree/main/bpmn) · [Guide](https://github.com/Sreejith4554/bpmn-process-redesign-guide/blob/main/docs/control-plan.md)
+[Repository](https://github.com/Sreejith4554/bpmn-process-redesign-guide) · [Technical evidence](https://github.com/Sreejith4554/bpmn-process-redesign-guide/actions/runs/52415907265) · [Guide](https://github.com/Sreejith4554/bpmn-process-redesign-guide/blob/main/docs/control-plan.md)
+
+### [Security Governance & Evidence Intelligence](https://github.com/Sreejith4554/pmo-portfolio-command-center/pull/6)
+
+<img src="assets/security-governance.svg" alt="Security evidence and risk treatment workflow" width="440">
+
+Standalone PMO reference extension assessing synthetic control evidence, treatment decisions and audit follow-up. **Delivery evidence:** 22 automated tests passed on the updated review branch. Its fixed scenario records five current evidence items from ten controls, one supported risk reduction, one overdue action and one unverified closure. These are sample outputs, not regulatory findings or certification.
+
+Python · SHA-256 · HTML · CSV · JSON
+
+[Review implementation](https://github.com/Sreejith4554/pmo-portfolio-command-center/pull/6) · [Hosted verification](https://github.com/Sreejith4554/pmo-portfolio-command-center/actions/runs/52415891004)
 
 ## Professional expertise
 
@@ -95,6 +105,12 @@ BPMN 2.0 XML · Mermaid · control planning
 | Business transformation | Process mapping, BPMN, SOPs, operational improvement, benefits measurement |
 | Risk, security and compliance | Risk controls, documented decisions, security governance and compliance fundamentals |
 | Data and business intelligence | Power BI, Excel, DAX, operational KPIs, evidence-based decision support |
+
+## Portfolio delivery governance
+
+[Cross-repository delivery tracker](https://github.com/Sreejith4554/Sreejith4554/issues/2) · [Portfolio controls and review dependencies](governance/portfolio-governance.md) · [Website review](https://github.com/Sreejith4554/Sreejith4554/pull/3)
+
+The tracker records actual issues, review branches, acceptance evidence and outstanding limitations. Native GitHub Projects configuration is planned and not yet active.
 
 ## Supporting delivery assets
 
