@@ -12,3 +12,5 @@
 @media(max-width:360px){.hero h1{font-size:clamp(44px,14vw,54px)}.hero-panel li{grid-template-columns:1fr;gap:4px}.brand{white-space:normal}}
 
 @media(min-width:721px){.project[data-category="Risk & security"]:not([hidden]){grid-column:1/-1;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:stretch}.project[data-category="Risk & security"] img{height:100%;min-height:200px;object-fit:contain;background:#10263f}}
+
+.process-figure{margin:18px 0}.diagram-scroll{overflow:auto;border:1px solid var(--line);border-radius:8px}.diagram-scroll:focus-visible{outline:3px solid var(--focus);outline-offset:3px}.diagram-scroll img{width:1200px;max-width:none;height:auto}.process-figure figcaption{font-size:14px;color:var(--muted);margin-top:8px}

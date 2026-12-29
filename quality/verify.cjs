@@ -79,6 +79,23 @@ async function browserPage(browser,base,rel,size,scheme,runAxe) {
       await buttons.first().click();
       assert.equal(await page.locator('.project:not([hidden])').count(),count);
     }
+    if(rel==='demos/operational-kpi-review.html'){
+      assert.equal(await page.locator('#projects').innerText(),'12');
+      assert.equal(await page.locator('#raid-count').innerText(),'5');
+      await page.locator('#region').selectOption('Europe');
+      await page.locator('#workstream').selectOption('ERP');
+      assert.equal(await page.locator('#projects').innerText(),'1');
+      assert.equal(await page.locator('#variance').innerText(),'12.0 d');
+      assert.equal(await page.locator('#raid-count').innerText(),'1');
+      assert.ok((await page.locator('#projects-body').innerText()).includes('PRJ-001'));
+      await page.locator('#region').selectOption('Global');
+      assert.equal(await page.locator('#projects').innerText(),'0');
+      assert.equal(await page.locator('#variance').innerText(),'N/A');
+      assert.ok((await page.locator('#projects-body').innerText()).includes('No records'));
+      await page.locator('#region').selectOption('All');
+      await page.locator('#workstream').selectOption('All');
+      assert.equal(await page.locator('#projects').innerText(),'12');
+    }
     if(!rel.startsWith('demos/')) {
       await page.goto(base+rel);
       await page.keyboard.press('Tab');
@@ -90,9 +107,9 @@ async function browserPage(browser,base,rel,size,scheme,runAxe) {
       // WCAG A/AA automated checks; manual accessibility review remains distinct.
       const ax = await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa']).analyze();
       for(const v of ax.violations) failures(label+' axe '+v.id+': '+v.nodes.map(n=>n.target.join(' ')).join('; '));
-      checks.push({page:rel,viewport:size,scheme,axeViolations:ax.violations.length,axeIncomplete:ax.incomplete.length});
+      checks.push({page:rel,viewport:size,scheme,axeViolations:ax.violations.length,axeIncomplete:ax.incomplete.length,axeIncompleteDetails:ax.incomplete.map(x=>({id:x.id,targets:x.nodes.map(n=>n.target)}))});
     } else checks.push({page:rel,viewport:size,scheme,axeViolations:'not run'});
-    if((rel==='index.html' || rel==='case-studies/security-governance.html') && runAxe) {
+    if((rel==='index.html' || rel==='case-studies/security-governance.html' || rel==='demos/operational-kpi-review.html' || rel==='case-studies/bpmn-process-redesign-guide.html') && runAxe) {
       await page.evaluate(()=>window.scrollTo(0,0));
       await page.screenshot({path:path.join(OUTPUT,rel.replace(/[/.]/g,'-')+'-'+size+'-'+scheme+'.png'),fullPage:true,animations:'disabled'});
     }
@@ -102,7 +119,7 @@ async function browserPage(browser,base,rel,size,scheme,runAxe) {
 (async()=>{
   await fs.mkdir(OUTPUT,{recursive:true});
   const pages=await walk(ROOT);
-  assert.equal(pages.length,9,'Unexpected page inventory');
+  assert.equal(pages.length,10,'Unexpected page inventory');
   const {server,base}=await startServer();
   const browser=await chromium.launch();
   try {
