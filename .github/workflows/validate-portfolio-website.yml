@@ -1,0 +1,44 @@
+name: Validate portfolio website
+on:
+  pull_request:
+    paths:
+      - 'docs/**'
+      - 'quality/**'
+      - '.github/workflows/validate-portfolio-website.yml'
+  push:
+    branches: ['review/portfolio-website']
+    paths:
+      - 'docs/**'
+      - 'quality/**'
+      - '.github/workflows/validate-portfolio-website.yml'
+permissions:
+  contents: read
+concurrency:
+  group: site-qa-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  browser-quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    defaults:
+      run:
+        working-directory: quality
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npm audit --audit-level=high
+      - run: npx playwright install --with-deps chromium
+      - run: npm test
+        env:
+          PORTFOLIO_EVIDENCE: ${{ runner.temp }}/portfolio-website-qa
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        if: always()
+        with:
+          name: portfolio-website-qa
+          path: ${{ runner.temp }}/portfolio-website-qa
+          retention-days: 7

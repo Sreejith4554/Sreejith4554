@@ -1,0 +1,13 @@
+{
+  "name": "portfolio-website-qa",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Browser and accessibility checks for the unpublished portfolio website",
+  "scripts": {
+    "test": "node verify.cjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "playwright": "1.62.1"
+  }
+}
