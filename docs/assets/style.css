@@ -10,3 +10,5 @@
 .case-main,.project-content,.expert,.evidence{overflow-wrap:anywhere}
 #content:focus{outline:none}
 @media(max-width:360px){.hero h1{font-size:clamp(44px,14vw,54px)}.hero-panel li{grid-template-columns:1fr;gap:4px}.brand{white-space:normal}}
+
+@media(min-width:721px){.project[data-category="Risk & security"]:not([hidden]){grid-column:1/-1;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:stretch}.project[data-category="Risk & security"] img{height:100%;min-height:200px;object-fit:contain;background:#10263f}}
